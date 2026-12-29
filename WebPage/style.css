@@ -1,0 +1,60 @@
+* {
+  font-family: "cascadia code", system-ui;
+  line-height: 1.5;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  background-color: #1D2A35;
+}
+
+.container {
+  display: block;
+  margin: 0 auto;
+}
+
+.led {
+  border: 1px solid #000;
+  line-height: 45px;
+  padding: 10px;
+  font-size: xx-large;
+  display: inline-block;
+  text-align: center;
+  border-radius: 5px;
+  margin: 10px;
+  width: 40%;
+  background-color: dodgerblue;
+  cursor: default;
+  transition: all 0.25s linear;
+}
+.led:hover {
+  background-color: #00bfff;
+  box-shadow: #00bfff 5px 5px 15px;
+}
+
+.off {
+  background-color: #ff0000;
+  padding: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #000;
+  transition: all 0.25s linear;
+}
+.off:hover {
+  padding: 5px 20px;
+}
+
+.on {
+  background-color: #00ff00;
+  padding: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #000;
+  transition: all 0.25s linear;
+}
+.on:hover {
+  padding: 5px 20px;
+}/*# sourceMappingURL=style.css.map */
